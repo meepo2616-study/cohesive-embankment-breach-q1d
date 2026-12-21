@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this model, parameter configurations, or observed field datasets, please cite the accompanying Journal of Hydrology article."
+title: "Quasi-one-dimensional cohesive embankment breach model: solver, case configurations, and observed field datasets"
+type: software
+version: "2.0.0"
+license: MIT
+keywords:
+  - embankment breach
+  - cohesive soil
+  - overtopping erosion
+  - headcut migration
+  - bank collapse
+  - quasi-one-dimensional model

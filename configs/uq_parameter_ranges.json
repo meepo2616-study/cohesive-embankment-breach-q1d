@@ -1,0 +1,13 @@
+{
+  "description": "Seven process parameters evaluated in Morris screening, Sobol variance decomposition, and quasi-Monte Carlo uncertainty propagation for the 3.2 m field embankment test (Fs,crit = 1.0 fixed as the theoretical limiting-equilibrium threshold).",
+  "base_case": "case1_field_3p2m.json",
+  "parameters": [
+    {"name": "kd", "symbol": "K_d", "unit": "m^3/(N*s)", "baseline": 7.5e-06, "low": 3.75e-06, "high": 1.5e-05, "distribution": "log-uniform"},
+    {"name": "c_headcut", "symbol": "C_h", "unit": "s^(-2/3)", "baseline": 0.0058, "low": 0.0029, "high": 0.0116, "distribution": "log-uniform"},
+    {"name": "k_lat", "symbol": "K_lat", "unit": "-", "baseline": 0.14, "low": 0.07, "high": 0.28, "distribution": "log-uniform"},
+    {"name": "k_col", "symbol": "k_col", "unit": "m/s", "baseline": 0.064, "low": 0.032, "high": 0.128, "distribution": "log-uniform"},
+    {"name": "cohesion_sat", "symbol": "c_sat", "unit": "kPa", "baseline": 3.7, "low": 2.5, "high": 5.0, "distribution": "uniform"},
+    {"name": "tau_c", "symbol": "tau_c", "unit": "Pa", "baseline": 27.56, "low": 19.292, "high": 35.828, "distribution": "uniform"},
+    {"name": "manning_n", "symbol": "n", "unit": "s/m^(1/3)", "baseline": 0.035, "low": 0.025, "high": 0.045, "distribution": "uniform"}
+  ]
+}
