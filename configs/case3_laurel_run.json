@@ -1,7 +1,7 @@
 {
   "case_id": "case3_laurel_run",
-  "title": "12.8 m Laurel Run Dam failure (1977, zero-refit unconstrained parameter transfer)",
-  "reference": "Wahl (1998); Wu (2013); SI Table S5",
+  "title": "12.8 m Laurel Run Dam failure (1977; 4 calibrated coefficients transferred unchanged, baseline K_d assumed)",
+  "reference": "Wahl (1998); Wu (2013); SI Table S7",
   "observed_metrics": {
     "Qp_slope_area_m3_s": 1050.0,
     "B_ave_m": 35.1,

@@ -1,7 +1,7 @@
 {
   "case_id": "case2_nhri_f2",
-  "title": "9.7 m NHRI#F2 cohesive dam breach test (zero-refit parameter transfer)",
-  "reference": "Zhang et al. (2009); Zhong et al. (2019, Table 3 & Fig. 9); SI Table S4",
+  "title": "9.7 m NHRI#F2 cohesive dam breach test (4 calibrated coefficients transferred unchanged; published site-specific K_d)",
+  "reference": "Zhang et al. (2009); Zhong et al. (2019, Table 3 & Fig. 9); SI Table S5",
   "onset_alignment": {
     "discharge_threshold_m3_s": 0.5,
     "evaluation_window_min": 48.0

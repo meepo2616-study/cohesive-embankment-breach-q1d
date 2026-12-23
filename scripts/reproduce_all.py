@@ -1,9 +1,9 @@
 """One-command reproduction of all three paper benchmark cases.
 
 Runs:
-  1. 3.2 m cohesive embankment field test (calibration baseline)
-  2. 9.7 m NHRI#F2 dam breach test (zero-refit floor-constrained transfer)
-  3. 12.8 m Laurel Run Dam failure (zero-refit unconstrained transfer)
+  1. 3.2 m cohesive embankment field test (5-parameter calibration baseline)
+  2. 9.7 m NHRI#F2 dam breach test (4 transferred coefficients + published K_d, floor-constrained)
+  3. 12.8 m Laurel Run Dam failure (4 transferred coefficients + baseline K_d, unconstrained)
 
 Writes:
   - outputs/reproduction_summary.csv
